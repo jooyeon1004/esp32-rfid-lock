@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 302" width="1100" height="302" role="img">
+<title>RFID lock relay timing</title>
+<desc>Relay HIGH for 1500 milliseconds, LOW for 200 milliseconds, reader reinitialization, and a final 300 millisecond pause. Initialization time is not to scale.</desc>
+<rect width="1100" height="302" rx="18" fill="#101936"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#ebefff">
+<text x="40" y="44" font-size="23" font-weight="bold">Approved card</text>
+<text x="1060" y="44" text-anchor="end" font-size="18" fill="#b9cce8">GPIO 13   /   HIGH-trigger relay</text>
+<rect x="150" y="78" width="630" height="117" fill="#203f52"/>
+<rect x="780" y="78" width="84" height="117" fill="#3e334e"/>
+<rect x="864" y="78" width="62" height="117" fill="#252744"/>
+<rect x="926" y="78" width="126" height="117" fill="#263251"/>
+<path d="M150 72V205 M780 72V205 M864 72V204 M926 72V204 M1052 72V204" stroke="#8291b2" stroke-dasharray="4 5"/>
+<path d="M108 178H150V94H780V178H1060" stroke="#7df0df" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<g font-size="17" fill="#bfd0f1" text-anchor="end"><text x="98" y="100">HIGH</text><text x="98" y="184">LOW</text></g>
+<g font-size="20" text-anchor="middle" font-weight="bold">
+<text x="465" y="145" fill="#95fff0">Relay ON  ·  1,500 ms</text>
+<text x="822" y="133" font-size="17" fill="#ffcdac">200 ms</text>
+<text x="895" y="133" fill="#c9b7ff">↻</text>
+<text x="989" y="133" fill="#c9daff">300 ms</text></g>
+<g font-size="17" fill="#c6d2ef" text-anchor="middle">
+<text x="150" y="228">Start</text><text x="780" y="228">OFF</text>
+<text x="895" y="228">Re-init*</text><text x="1052" y="228">Idle</text></g>
+<text x="40" y="276" font-size="17" fill="#b6c4df">Firmware timing   /   *Reader initialization is shown schematically. Physical movement is not measured.</text>
+</g></svg>
